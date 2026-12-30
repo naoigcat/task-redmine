@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile_inline: |
-        FROM ruby:3.4.5-slim-bullseye
+        FROM ruby:3.4.13-slim-bookworm
         WORKDIR /app
         COPY Gemfile Gemfile.lock /app/
         RUN apt-get update && apt-get install -y \
